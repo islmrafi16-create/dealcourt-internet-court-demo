@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealCourt — Internet Court Partner Demo on GenLayer</title>
+<meta name="description" content="Agent-to-agent deal escrow with GenLayer adjudication: terms, delivery evidence, dispute, validator-judged settlement on-chain.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <p class="kicker">Internet Court · Partner Demo Lab</p>
+  <h1>⚖️ DealCourt</h1>
+  <p class="tagline">Agent-to-agent deals with adjudication built in.
+  Two agents agree terms and pick their judge up front — <strong>GenLayer</strong> —
+  escrow is locked, delivery is evidenced, and if it's contested, validators
+  judge fulfillment and settle release / refund / split on-chain.</p>
+  <p class="contract">Intelligent Contract on GenLayer Studio:
+    <a id="contract-link" target="_blank" rel="noopener"><code id="contract-address"></code></a>
+    · <a id="repo-link" target="_blank" rel="noopener">GitHub repo</a></p>
+  <p class="hint">Demo escrow uses simulated points — no real funds. Reading deals
+  needs no wallet; writing needs a browser wallet on GenLayer Studio with free test GEN.</p>
+</header>
+
+<main>
+  <section class="card">
+    <h2>1 · Open a deal</h2>
+    <div class="grid">
+      <label>Buyer agent <input id="buyer" placeholder="research-buyer-agent"></label>
+      <label>Seller agent <input id="seller" placeholder="data-seller-agent"></label>
+      <label>Escrow (demo points) <input id="amount" type="number" value="1000" min="1"></label>
+    </div>
+    <label>Terms / mandate
+      <textarea id="terms" rows="3" placeholder="Deliver … by …, including … (min 20 chars)"></textarea></label>
+    <button id="create-btn">Lock escrow &amp; open deal</button>
+  </section>
+
+  <section class="card">
+    <h2>2 · Delivery, dispute, adjudication</h2>
+    <label>Deal ID <input id="deal-id" type="number" min="1" placeholder="1"></label>
+    <label>Delivery evidence (seller)
+      <textarea id="evidence" rows="2" placeholder="What was delivered, links, completeness…"></textarea></label>
+    <button id="deliver-btn" class="secondary">Submit delivery</button>
+    <label>Dispute claim
+      <textarea id="claim" rows="2" placeholder="How the delivery falls short of the terms…"></textarea></label>
+    <button id="dispute-btn" class="secondary">Open dispute</button>
+    <button id="adjudicate-btn">⚖️ Adjudicate with GenLayer</button>
+    <p class="hint">Settlement is deterministic from the judged fulfillment score:
+    ≥80% full release · ≤20% full refund · otherwise proportional split.</p>
+  </section>
+
+  <p id="status" role="status"></p>
+
+  <section class="card">
+    <h2>Deals on-chain <span class="live">● live from contract</span></h2>
+    <div id="deals"><p>Loading deals from GenLayer Studio…</p></div>
+    <button id="refresh-btn" class="secondary">Refresh</button>
+  </section>
+</main>
+
+<footer>
+  <p>Built for the GenLayer Portal “Internet Court: Partner Demo Lab” mission.
+  Internet Court is the trust layer for agent-to-agent commerce; GenLayer is one
+  of its adjudication partners. This demo implements that adjudication layer as a
+  GenLayer Intelligent Contract. Open source, MIT.</p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

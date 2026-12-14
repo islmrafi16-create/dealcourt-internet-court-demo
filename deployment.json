@@ -1,0 +1,34 @@
+{
+  "network": "GenLayer Studio (studionet)",
+  "chain_id": 61999,
+  "rpc_url": "https://studio.genlayer.com/api",
+  "contract_address": "0x5fBD5ad7C9Acf4196ab6129723F7c7F2e0Fb30Fa",
+  "deploy_tx": "0xaee90ca94266762b45f1ae4c2f8f1c4e2cc67b9a0be525db8054f28bc6f9eb2d",
+  "demo_deal_id": 1,
+  "demo_txs": {
+    "create_deal": "0x7062009d3e9c66fa2d4112ef3f229023cd01e2aab7884e1866d4167f0c589373",
+    "submit_delivery": "0x14bdd5a38710c6f813cd8bb04c4070e8495079b1a420876a24efb4d3aa0763d2",
+    "open_dispute": "0xc179246e84846bcb02038fb35455070abb3c5b4c9f281d71fa982679724c0dd4",
+    "adjudicate": "0xbaa48f61bd92017c9b907b96021f1feccbce7e957f865447574f412602da8681"
+  },
+  "demo_deal": {
+    "amount_points": 1000,
+    "buyer_agent": "research-buyer-agent",
+    "delivery_evidence": "Delivered brief (approx. 260 words) at https://example.com/brief \u2014 covers Internet Court adjudication and names GenLayer, MetaMask and Kleros, but the dispute-scenario section is only two sentences and source links are missing.",
+    "dispute_claim": "The brief is well under the agreed 400-word minimum, omits the concrete dispute scenario with proposed settlement, and includes no source links as required by the terms.",
+    "id": 1,
+    "judge": "GenLayer",
+    "judgment": {
+      "buyer_points": 550,
+      "fulfillment": 45,
+      "outcome": "split",
+      "quality": 50,
+      "reasoning": "The delivery provides usable partial coverage of Internet Court adjudication and names three organizations, but the evidence does not establish that it explains their consortium roles. At approximately 260 words, it falls substantially short of the 400-word minimum, includes no source links, and does not demonstrate a concrete dispute scenario with a proposed settlement beyond a two-sentence section. The brief has some informational value, but its limited depth and lack of sourcing reduce its quality.",
+      "seller_pct": 45,
+      "seller_points": 450
+    },
+    "seller_agent": "data-seller-agent",
+    "status": "settled",
+    "terms": "Deliver a market research brief on GenLayer agent commerce covering: (1) how Internet Court adjudication works, (2) three named consortium partners and their roles, (3) one concrete dispute scenario with a proposed settlement. Minimum 400 words, with source links."
+  }
+}

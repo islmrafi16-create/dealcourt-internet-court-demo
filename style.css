@@ -1,0 +1,38 @@
+:root { color-scheme: dark; --bg:#0b0f14; --card:#121922; --line:#26313f;
+  --text:#e8eef4; --muted:#9fb0c0; --accent:#d4a017; --green:#2ea043;
+  --red:#f85149; --amber:#d29922; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background:var(--bg); color:var(--text); line-height:1.55; }
+header, main, footer { max-width: 880px; margin:0 auto; padding:1rem 1.25rem; }
+header { text-align:center; padding-top:2.5rem; }
+.kicker { color:var(--accent); font-weight:700; letter-spacing:.08em;
+  text-transform:uppercase; font-size:.82rem; }
+h1 { font-size:2.6rem; margin:.2rem 0; }
+.tagline { color:var(--muted); font-size:1.08rem; }
+.contract code { color:var(--accent); word-break:break-all; }
+.card { background:var(--card); border:1px solid var(--line); border-radius:12px;
+  padding:1.25rem; margin:1.25rem 0; }
+label { display:block; margin:.75rem 0; font-weight:600; }
+input, textarea { width:100%; margin-top:.35rem; padding:.6rem; border-radius:8px;
+  border:1px solid var(--line); background:var(--bg); color:var(--text);
+  font:inherit; font-weight:400; }
+.grid { display:grid; grid-template-columns:1fr 1fr 1fr; gap:1rem; }
+@media (max-width:640px){ .grid{grid-template-columns:1fr;} }
+button { background:var(--accent); color:#111; border:0; border-radius:8px;
+  padding:.7rem 1.3rem; margin:.35rem .35rem .35rem 0; font:inherit;
+  font-weight:700; cursor:pointer; }
+button:disabled { opacity:.55; cursor:wait; }
+button.secondary { background:transparent; border:1px solid var(--line); color:var(--text); }
+.hint, footer, .meta { color:var(--muted); font-size:.92rem; }
+.live { color:var(--green); font-size:.85rem; }
+.deal { border-top:1px solid var(--line); padding:1rem 0; }
+.deal:first-child { border-top:0; }
+.status { font-size:.78rem; border:1px solid var(--line); border-radius:999px;
+  padding:.15rem .6rem; vertical-align:middle; text-transform:uppercase; }
+.status.settled { color:var(--green); } .status.disputed { color:var(--red); }
+.outcome { font-weight:800; font-size:1.05rem; }
+.outcome.release { color:var(--green); } .outcome.refund { color:var(--red); }
+.outcome.split { color:var(--amber); }
+a { color:#58a6ff; }
+#status { min-height:1.4em; word-break:break-all; }
